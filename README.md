@@ -1,1 +1,11 @@
-<img width="1200" height="645" alt="image" src="https://github.com/user-attachments/assets/8a4e9e0a-5e0b-4055-992b-662ebc74e601" />
+<div align="center">
+  <img width="523" height="254"  />
+
+  <br><br>
+
+  <strong>elias</strong> ㅤ eli ㅤ / ㅤ he him
+
+  <br><br>
+
+  16 ㅤ c+h ㅤ 
+</div>
