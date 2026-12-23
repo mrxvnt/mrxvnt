@@ -19,7 +19,7 @@
 
   mostly afk
   <br>
-  feel free to whisper
+ int i need mates
 
   <br><br>
 
