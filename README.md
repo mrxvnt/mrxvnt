@@ -23,8 +23,6 @@
 
   <br><br>
 
-  <a href="https://guns.lol/mrvxnt">guns.lol</a>
-
   <br><br>
 
   <img src="https://komarev.com/ghpvc/?username=mrvxnt&label=views&color=454950&style=flat-square" alt="views">
