@@ -1,3 +1,4 @@
+
 <div align="center">
 
   <img src="https://github.com/user-attachments/assets/b954e317-22ea-4ddb-a819-602cdbf80d31" width="540" alt="">
@@ -10,17 +11,19 @@
 
   <br><br>
 
- int
+  int
   <br>
   bcf fnf
- 
 
+  <br><br>
 
-  
-  <br>
   mostly afk
   <br>
   feel free to whisper
+
+  <br><br>
+
+  <a href="https://guns.lol/mrvxnt">guns.lol</a>
 
   <br><br>
 
