@@ -13,13 +13,13 @@
 
   int
   <br>
-  bcf fnf
+  bcf fnf jjk
 
   <br><br>
 
   mostly afk
   <br>
- int i need mates
+ int pls i need mates
 
   <br><br>
 
